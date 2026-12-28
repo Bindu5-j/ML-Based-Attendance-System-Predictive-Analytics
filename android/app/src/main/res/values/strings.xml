@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Attendance</string>
+
+    <!-- screen titles -->
+    <string name="change_password">Change password</string>
+    <string name="my_records">My attendance</string>
+    <string name="submit_reason">Explain an absence</string>
+    <string name="my_requests">My absence reasons</string>
+
+    <!-- login -->
+    <string name="login_title">My Attendance</string>
+    <string name="login_subtitle">MIT Thandavapura · log in with your USN</string>
+    <string name="usn_label">USN</string>
+    <string name="password_label">Password</string>
+    <string name="log_in">Log in</string>
+    <string name="error_usn_required">Enter your USN</string>
+    <string name="error_password_required">Enter your password</string>
+    <string name="error_not_student">This app is for students. Faculty use the website.</string>
+
+    <!-- password -->
+    <string name="forced_note">You are using a temporary password. Choose your own to continue.</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password (8+ characters, letters and numbers)</string>
+    <string name="repeat_password">Repeat new password</string>
+    <string name="save_password">Save password</string>
+    <string name="error_weak_password">Use at least 8 characters with letters and numbers</string>
+    <string name="error_password_mismatch">The passwords do not match</string>
+    <string name="password_changed">Password changed</string>
+
+    <!-- home -->
+    <string name="no_data_dash">–</string>
+    <string name="greeting">%1$s · %2$s</string>
+    <string name="overall_heading">Overall attendance</string>
+    <string name="overall_detail">%1$d of %2$d classes attended · %3$s%% required</string>
+    <string name="subjects_heading">By subject</string>
+    <string name="no_subjects">No subjects yet.</string>
+    <string name="subject_detail">%1$d of %2$d attended · %3$d classes left</string>
+    <string name="subject_excused"> · %1$d excused</string>
+    <string name="view_records">All my attendance</string>
+    <string name="view_absences">Explain an absence</string>
+    <string name="view_requests">My absence reasons</string>
+    <plurals name="pending_requests">
+        <item quantity="one">%1$d absence reason is waiting for review</item>
+        <item quantity="other">%1$d absence reasons are waiting for review</item>
+    </plurals>
+    <string name="refresh">Refresh</string>
+    <string name="log_out">Log out</string>
+
+    <!-- records -->
+    <string name="filter_label">Show</string>
+    <string-array name="record_filters">
+        <item>All classes</item>
+        <item>Absent</item>
+        <item>Present</item>
+        <item>Excused</item>
+    </string-array>
+    <string name="load_more">Load more</string>
+    <string name="no_records">No classes recorded yet.</string>
+    <string name="no_reason_needed">You were not absent for this class.</string>
+    <string name="session_not_closed">This class is still in progress. Try again after it is closed.</string>
+    <string name="reason_already">A reason for this class is already %1$s.</string>
+    <string name="reason_state">Reason: %1$s</string>
+    <string name="tap_to_explain">Tap to explain this absence</string>
+
+    <!-- submit reason -->
+    <string name="class_label">Missed class</string>
+    <string name="reason_label">Reason</string>
+    <string name="reason_hint">For example: I was ill with fever and visited the doctor.</string>
+    <string name="attachment_help">Optional: a medical certificate or letter (JPG, PNG or PDF, up to 5 MB).</string>
+    <string name="attach_file">Attach file</string>
+    <string name="remove_file">Remove</string>
+    <string name="no_file">No file attached</string>
+    <string name="send_reason">Send reason</string>
+    <string name="error_reason_short">Write at least %1$d characters</string>
+    <string name="error_file_too_large">That file is larger than 5 MB. Choose a smaller one.</string>
+    <string name="reason_sent">Reason sent. Your faculty will review it.</string>
+
+    <!-- requests -->
+    <string name="no_requests">You have not sent any absence reasons.</string>
+    <string name="attached">Attached: %1$s</string>
+    <string name="review_note">%1$s: %2$s</string>
+
+    <!-- leave certificates -->
+    <string name="upload_leave">Upload leave certificate</string>
+    <string name="view_leaves">My leave certificates</string>
+    <string name="leave_intro">Missed one or more days? Upload your medical or other leave certificate. After it is approved, every class you missed on those days is marked excused.</string>
+    <string name="leave_from">From</string>
+    <string name="leave_to">To</string>
+    <string name="pick_date">Choose date</string>
+    <plurals name="leave_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="leave_reason_hint">For example: viral fever, doctor advised rest.</string>
+    <string name="certificate_label">Certificate</string>
+    <string name="certificate_help">A clear photo (JPG, PNG) or PDF of the certificate, up to 5 MB. Make sure your name, USN and the dates are readable.</string>
+    <string name="choose_certificate">Choose certificate</string>
+    <string name="send_leave">Send for approval</string>
+    <string name="error_dates_required">Choose both dates</string>
+    <string name="error_dates_order">The leave cannot end before it starts</string>
+    <string name="error_certificate_required">Attach the certificate</string>
+    <string name="leave_sent">Certificate sent. It is checked automatically and then reviewed by the HOD.</string>
+    <string name="no_leaves">You have not uploaded any leave certificates.</string>
+    <string name="leave_classes">%1$d classes in these dates</string>
+    <string name="leave_corrected">%1$d absences changed to excused</string>
+    <string name="leave_to_excuse">%1$d absences will be excused if approved</string>
+    <string name="leave_file">File: %1$s</string>
+    <string name="leave_note">Note from the reviewer: %1$s</string>
+
+    <!-- Update 6: dashboard, history, predictions, notifications -->
+    <string name="class_line">%1$s · Semester %2$d · Section %3$s</string>
+    <string name="counts_line">%1$d present · %2$d absent · %3$d excused</string>
+    <string name="expected_heading">Expected at the end of the semester</string>
+    <string name="shortage_chance">Chance of finishing below %1$s%%: %2$d%%</string>
+    <string name="demo_model_note">(demo model trained on synthetic data)</string>
+    <string name="patterns_heading">Your absence patterns</string>
+    <string name="no_patterns">No pattern found in your absences.</string>
+    <string name="history_button">Daily and monthly history</string>
+    <string name="predictions_button">Predictions and graphs</string>
+    <string name="notifications_button">Notifications</string>
+    <string name="notifications_unread">Notifications (%1$d new)</string>
+    <string name="history_title">Attendance history</string>
+    <string name="monthly_heading">Monthly attendance</string>
+    <string name="daily_heading">Day by day · %1$s</string>
+    <string name="month_row">%1$s · %2$s · %3$d present, %4$d absent</string>
+    <string name="day_row">%1$s %2$s · %3$d present, %4$d absent</string>
+    <string name="tap_month">Tap a month to see its days.</string>
+    <string name="no_history">No closed classes yet.</string>
+    <string name="predictions_title">Predictions</string>
+    <string name="subject_graph_heading">Subject-wise prediction</string>
+    <string name="subject_graph_note">Now and expected at the end of the semester. The dashed line is %1$s%%.</string>
+    <string name="weekday_heading">Weekday absence pattern</string>
+    <string name="weekday_note">Share of your classes missed on each weekday.</string>
+    <string name="series_now">Now</string>
+    <string name="series_expected">Expected</string>
+    <string name="series_ml">ML predicted</string>
+    <string name="subject_prediction">Now %1$s · expected %2$s</string>
+    <string name="subject_prediction_ml">Now %1$s · expected %2$s · ML %3$s</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="no_notifications">Nothing new in the last 45 days.</string>
+    <string name="notice_many">%1$d new attendance updates</string>
+    <string name="channel_updates">Attendance updates</string>
+    <string name="channel_important">Important (absences, warnings, leave decisions)</string>
+    <string name="kind_attendance">Attendance</string>
+    <string name="kind_shortage">Shortage warning</string>
+    <string name="kind_leave">Leave certificate</string>
+    <string name="kind_absence_reason">Absence reason</string>
+    <string name="kind_announcement">Announcement</string>
+
+    <!-- Improved login, dashboard, table, history & error handling -->
+    <string name="login_hero_badge">MIT THANDAVAPURA · STUDENT PORTAL</string>
+    <string name="login_heading">Welcome back</string>
+    <string name="login_sub">Sign in with your university seat number (USN)</string>
+    <string name="usn_hint">e.g. 4MN23CS016</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="signing_in">Signing in…</string>
+
+    <string name="retry">Retry</string>
+    <string name="refreshing">Updating…</string>
+    <string name="cached_offline">Showing saved data. Tap Retry to refresh.</string>
+    <string name="kpi_conducted">Conducted</string>
+    <string name="kpi_attended">Attended</string>
+    <string name="kpi_absent">Absent</string>
+    <string name="kpi_attention">Need focus</string>
+    <string name="quick_actions_heading">Quick actions</string>
+    <string name="subject_table_heading">Subject-wise attendance</string>
+    <string name="subject_table_hint">Scroll horizontally for details · Tap a subject to view classes</string>
+    <string name="col_code">Code</string>
+    <string name="col_subject">Subject</string>
+    <string name="col_attended">Attended</string>
+    <string name="col_total">Total</string>
+    <string name="col_pct">%</string>
+    <string name="col_status">Status</string>
+    <string name="status_good">Good</string>
+    <string name="status_attention">Attention</string>
+    <string name="status_shortage">Shortage</string>
+    <string name="status_critical">Critical</string>
+    <string name="status_none">No data</string>
+    <string name="view_subject_records">View class-by-class records</string>
+    <string name="close">Close</string>
+
+    <string name="all_statuses">All</string>
+    <string name="all_subjects">All subjects</string>
+    <string name="no_history_filtered">No classes match the selected filter.</string>
+    <string name="view_all_records">Open all records</string>
+    <string name="records_for_subject">%1$s · Records</string>
+    <string name="predictions_intro">Baseline compares your last 5 classes (60%%) with your overall rate (40%%) across remaining planned sessions.</string>
+    <string name="action_history_sub">Monthly &amp; daily</string>
+    <string name="action_records_sub">Full class log</string>
+    <string name="action_predictions_sub">Trends &amp; risk</string>
+    <string name="action_notices_sub">Updates &amp; alerts</string>
+    <string name="action_explain_sub">Submit reason</string>
+    <string name="action_reasons_sub">Review status</string>
+    <string name="action_upload_leave_sub">Medical cert</string>
+    <string name="action_leaves_sub">Track leaves</string>
+
+    <!-- Offline-first sync & privacy -->
+    <string name="sync_online">Online · Data updated</string>
+    <string name="sync_offline">Offline – Showing saved data</string>
+    <string name="sync_syncing">Updating…</string>
+    <string name="last_synced_fmt">Last updated: %1$s</string>
+    <string name="pending_uploads_fmt">%1$d pending submission(s) waiting to sync</string>
+    <string name="initial_sync_title">Initial sync required</string>
+    <string name="initial_sync_body">Sign in while connected to the internet once to download your attendance, subjects, and predictions.</string>
+    <string name="session_expired_reauth">Your session has expired. Please sign in online to continue.</string>
+    <string name="offline_prediction_note">Previously generated predictions (saved %1$s)</string>
+    <string name="pending_sync_label">Pending sync</string>
+    <string name="waiting_to_sync">Waiting to sync</string>
+    <string name="filter_date_hint">Filter date (e.g. 2026-11 or 2026-11-10)</string>
+    <string name="error_upload_failed">Could not prepare the selected file for upload.</string>
+
+    <!-- Splash, Navigation, Remember Login, Subjects & Profile -->
+    <string name="splash_title">MITT Attendance</string>
+    <string name="splash_tagline">Predictive Analytics &amp; Offline Student Portal</string>
+    <string name="splash_footer">MAHARAJA INSTITUTE OF TECHNOLOGY THANDAVAPURA</string>
+    <string name="remember_login">Remember me</string>
+    <string name="error_sign_in_failed">Unable to sign in right now. Please try again.</string>
+
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_history">History</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="subjects_title">Subject-wise attendance</string>
+    <string name="tap_for_history">Details &amp; trend →</string>
+    <string name="subj_counts_fmt">%1$d present · %2$d absent · %3$d total</string>
+    <string name="subj_counts_excused_fmt">%1$d present · %2$d absent · %3$d excused · %4$d total</string>
+    <string name="faculty_prefix_fmt">Faculty: %1$s</string>
+    <string name="faculty_unassigned">Faculty: Not assigned yet</string>
+
+    <string name="header_brand">MITT ATTENDANCE</string>
+    <string name="header_my_attendance">My Attendance</string>
+    <string name="more_options">More options</string>
+    <string name="navigate_back">Back</string>
+    <string name="kpi_excused">Excused</string>
+    <string name="present">Present</string>
+    <string name="threshold_focus_fmt">Required %1$s%% · %2$d subject(s) need attention</string>
+    <string name="subject_analytics_heading">Subject-wise attendance analytics</string>
+    <string name="subject_analytics_sub">Required threshold: %1$s%% · Tap any bar or card for trend &amp; classes</string>
+    <string name="subject_cards_heading">All subjects</string>
+    <string name="subject_detail_title">Subject details</string>
+    <string name="subject_trend_heading">Attendance trend</string>
+    <string name="subject_trend_sub">Cumulative attendance progression across closed classes vs %1$s%% requirement</string>
+    <string name="overall_trend_heading">Overall attendance trend</string>
+    <string name="overall_trend_sub">Chronological progression across all recorded classes (verified data only)</string>
+    <string name="distribution_heading">Attendance distribution</string>
+    <string name="distribution_note">Breakdown across %1$d recorded classes (verified attendance only)</string>
+    <string name="trend_empty_state">At least 2 closed classes are needed to chart an attendance trend.</string>
+    <string name="subject_history_heading">Class-by-class history</string>
+    <string name="subject_history_empty">No recorded sessions synced yet for this subject.</string>
+    <string name="analytics_ml_note">Predictions are based on verified attendance patterns and remain separate from actual recorded percentages.</string>
+
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_overline">AUTHENTICATED STUDENT ACCOUNT</string>
+    <string name="offline_sync_heading">Attendance sync &amp; cache</string>
+    <string name="offline_stats_fmt">Saved on device: %1$d subjects · %2$d records · %3$d notices · %4$d pending queue</string>
+    <string name="sync_now">Update attendance</string>
+    <string name="sync_completed_ok">Attendance data updated.</string>
+    <string name="sync_offline_kept">Offline – Showing saved data.</string>
+    <string name="theme_heading">Appearance theme</string>
+    <string name="theme_system">Follow device theme</string>
+    <string name="theme_light">Light academic theme</string>
+    <string name="theme_dark">Dark academic theme</string>
+    <string name="account_heading">Account &amp; security</string>
+    <string name="change_pw_online_only">Connect to the internet to change your password.</string>
+    <string name="logout_confirm_title">Log out?</string>
+    <string name="logout_confirm_body">Logging out removes your encrypted session and clears locally cached offline data from this phone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="all_subjects_btn">All subjects</string>
+    <string name="faculty_prefix">Faculty: %1$s</string>
+</resources>

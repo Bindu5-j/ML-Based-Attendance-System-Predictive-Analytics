@@ -1,0 +1,15 @@
+# never commit these
+backend/.env
+backend/attendance.db
+backend/uploads/
+backend/models/*.onnx
+backend/ml/*.joblib
+__pycache__/
+*.pyc
+.venv/
+web/node_modules/
+web/dist/
+android/.gradle/
+android/app/build/
+android/local.properties
+android/.idea/

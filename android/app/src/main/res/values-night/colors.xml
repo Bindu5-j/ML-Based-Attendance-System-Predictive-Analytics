@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Academic Palette: Deep Slate/Navy surface hierarchy with high-contrast legible inks -->
+    <color name="ink">#F1F5F9</color>
+    <color name="ink_dark">#080E1A</color>
+    <color name="hero_bg">#16233E</color>
+    <color name="hero_title">#FFFFFF</color>
+    <color name="hero_sub">#CBD5E1</color>
+    <color name="hero_overline">#93C5FD</color>
+    <color name="btn_primary_bg">#2563EB</color>
+    <color name="btn_primary_bg_disabled">#802563EB</color>
+    <color name="btn_primary_text">#FFFFFF</color>
+
+    <color name="paper">#0B1220</color>
+    <color name="surface">#151F32</color>
+    <color name="surface_alt">#1B2840</color>
+    <color name="rule">#2A3A57</color>
+    <color name="action">#60A5FA</color>
+    <color name="action_soft">#1E3A5F</color>
+    <color name="margin_red">#FB7185</color>
+    <color name="present">#2DD4BF</color>
+    <color name="amber">#FBBF24</color>
+    <color name="muted">#94A3B8</color>
+    <color name="skeleton">#1E293B</color>
+
+    <!-- Risk indicator pills in Dark Mode -->
+    <color name="risk_green">#2DD4BF</color>
+    <color name="risk_green_bg">#0F3532</color>
+    <color name="risk_green_text">#99F6E4</color>
+    <color name="risk_yellow">#FBBF24</color>
+    <color name="risk_yellow_bg">#3D2B0D</color>
+    <color name="risk_yellow_text">#FDE68A</color>
+    <color name="risk_red">#FB7185</color>
+    <color name="risk_red_bg">#3F1520</color>
+    <color name="risk_red_text">#FECDD3</color>
+    <color name="risk_grey">#94A3B8</color>
+    <color name="risk_grey_bg">#1E293B</color>
+    <color name="risk_grey_text">#CBD5E1</color>
+
+    <!-- Chart series in Dark Mode -->
+    <color name="series_blue">#60A5FA</color>
+    <color name="series_orange">#FBBF24</color>
+    <color name="series_aqua">#2DD4BF</color>
+</resources>
